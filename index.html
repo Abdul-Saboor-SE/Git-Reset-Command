@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Git Reset Command</title>
+</head>
+<body>
+  <h1>Git Reset Command</h1>
+  <p>
+    <code>git reset</code> moves the current branch pointer and can optionally change the staging area and working directory.
+  </p>
+  <pre>
+# Move HEAD to a commit, keep changes staged
+git reset --soft &lt;commit_id&gt;
+
+# Move HEAD and unstage changes (default)
+git reset [--mixed] &lt;commit_id&gt;
+
+# Move HEAD, unstage, and discard working directory changes
+git reset --hard &lt;commit_id&gt;
+  </pre>
+  <p>
+    <strong>Warning:</strong> <code>--hard</code> will permanently discard uncommitted changes.
+  </p>
+</body>
+</html>
